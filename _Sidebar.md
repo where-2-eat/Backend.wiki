@@ -6,7 +6,7 @@
 # Meeting Minutes
 &rarr; [January](https://github.com/where-2-eat/Backend/wiki/January-Meeting-Minutes) <br/>
 &rarr; [February](https://github.com/where-2-eat/Backend/wiki/February-Meeting-Minutes) <br/>
-&rarr; [With TA]()
+&rarr; [With TA](https://github.com/where-2-eat/Backend/wiki/Minutes-with-TA)
 
 # Extras
 [Flowchart]()
