@@ -9,4 +9,4 @@
 &rarr; [With TA](https://github.com/where-2-eat/Backend/wiki/Minutes-with-TA)
 
 # Extras
-[Flowchart]()
+[Flowchart](https://github.com/where-2-eat/Backend/wiki/Application-Flowchart)
