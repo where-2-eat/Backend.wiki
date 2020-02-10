@@ -8,11 +8,6 @@ Our project is to develop a decision-making application that will be able to sel
 <br/><br/>
 A database will be referenced for new users and for saving their restaurant choices. The decision-making application will serve for the web, iOS, and Android devices.
 
-#
-
-Documentation for the deliverables:
- 
-...
 
 ## Questions or need help?
 Check out our git contributors for different ways of getting in touch. <br/>
